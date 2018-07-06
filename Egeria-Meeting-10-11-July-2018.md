@@ -11,7 +11,7 @@
     * Egeria packaging/modules.
     * Can we have a demo of Egeria? 
 * Governance Engine OMAS deep dive.
-* Short update on PoCs progress (Cognos, Microsoft)
+
 
 ## Wednesday 11 July 2018
 ### Attendees
