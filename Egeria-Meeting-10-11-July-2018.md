@@ -5,6 +5,7 @@
 ### Attendees
 ### Agenda
 
+09h - 17:30h
 * Overview of Egeria current state.
     * Scope of Egeria.
     * Code and way of working. What needs still to happen?
@@ -17,6 +18,7 @@
 ### Attendees
 ### Agenda
 
+09h - 17:00h
 * Discussion on Open Source Summit in Vancouver. 
     * What pieces would we like to demo?
     * Work group to prepare for summit.
