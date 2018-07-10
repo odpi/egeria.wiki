@@ -45,11 +45,12 @@
     * Code and way of working. What needs still to happen?
     * Egeria packaging/modules.
     * Automated build and Egeria in Maven Central.
+        * We can push a snapshot 
     * Can we have a demo of Egeria? 
 * Governance Engine OMAS deep dive.
 * Subject Area OMAS update.
 * Atlas Local Connector state update. Progress on code split.  
-
+    * Graham will work on the  
 
 ## Wednesday 11 July 2018
 ### Attendees
