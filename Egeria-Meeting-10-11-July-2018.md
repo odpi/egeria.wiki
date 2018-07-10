@@ -4,18 +4,18 @@
 ## Tuesday 10 July 2018
 ### Attendees
 
-Mandy Chessell 
-David Radley 
-Nigel Jones 
-Graham Wallis 
-Ferd Scheepers
-Maryna Strelchuk 
-Mike Nicpan 
-Bogdan-Mihail Sava
-Jing Zhou
-Ruxandra-Gabriela Rosu
-Guy Ackermans
-Chris Replogle
+* Mandy Chessell 
+* David Radley 
+* Nigel Jones 
+* Graham Wallis 
+* Ferd Scheepers
+* Maryna Strelchuk 
+* Mike Nicpan 
+* Bogdan-Mihail Sava
+* Jing Zhou
+* Ruxandra-Gabriela Rosu
+* Guy Ackermans
+* Chris Replogle
 
 
 ### Agenda
