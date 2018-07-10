@@ -16,7 +16,14 @@
         * _Samples_(for developer to start with) integration and configuration.
         * _Demos_ (for the end users). Provide a docker container.
         * Mandy will move the compliance pack from data-governace space to Egeria
-        * _Suggestions for the Egeria landing/general page._ On the landing/general page provide whole topology, leave the short sentence to describe what component is about. 
+        * _Suggestions for the Egeria landing/general page._ 
+            * Information/reference material structured by the role: developer integrator.  
+            * On the landing/general page provide whole topology, leave the short sentence to describe what component is about.
+            * See it in action demo/video button.
+        * _ODPi Open Metadata page_ 
+            * See it in action video button.
+            * Add some history bachground
+        * Logo  
 
     * Code and way of working. What needs still to happen?
     * Egeria packaging/modules.
