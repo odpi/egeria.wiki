@@ -8,6 +8,13 @@
 09h - 17:30h
 * Overview of Egeria current state.
     * Scope of Egeria.
+        * Compliance suite. First, we will focus on the functional testing/compliance. Next, we will add 
+          performance testing (benchmarking on speed and volume).
+        * Version number for the testing. Version 1 compliant. Group of consumers that should also take part in 
+          the test creation.
+        * Virtualiser will sit in the adapters/open-connectors/governance-daemon-connectors/view-generator-connectors
+        * TO DO: Review and polish out the structure “connector – plugin piece with logic - connector
+
     * Code and way of working. What needs still to happen?
     * Egeria packaging/modules.
     * Automated build and Egeria in Maven Central.
