@@ -25,5 +25,6 @@
 * Discussion on Open Source Summit in Vancouver. 
     * What pieces would we like to demo?
     * Work group to prepare for summit.
+* Open Source Best Practices 
 * Lineage
 * Update on IGC 11.7 Event Mapper and IGC Connector that IGC team has implemented.
