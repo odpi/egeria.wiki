@@ -10,7 +10,7 @@
     * Scope of Egeria.
         * _Compliance suite_. First, we will focus on the functional testing/compliance. Next, we will add 
           performance testing (benchmarking on speed and volume).
-        * Version number for the testing. Version 1 compliant. Group of consumers that should also take part in 
+        * Version number for the testing. e.g. "Version 1 compliant". Group of consumers that should also take part in 
           the test creation.
         * _Virtualiser_ will sit in the adapters/open-connectors/governance-daemon-connectors/view-generator-connectors. TO DO: Review and polish out the structure “connector – plugin piece with logic - connector.
         * _Samples_(for developer to start with) integration and configuration.
