@@ -23,7 +23,9 @@
         * _ODPi Open Metadata page_ 
             * See it in action video button.
             * Add some history bachground
-        * Logo  
+        * Logo
+        * Glossary of terms
+        * FAQ. e.g.What do you mean with the virtual connector?    
 
     * Code and way of working. What needs still to happen?
     * Egeria packaging/modules.
