@@ -92,4 +92,5 @@ And connectors in adapters/open-connectors/governance-daemon-connectors/view-gen
     * Need for the clear use cases for lineage.
     * EGERIA-14 Design Lineage for Egeria, EGERIA-15 Create specification for operational lineage in Egeria.
     * We will have a lineage dedicated session during August Egeria meeting in Bucharest.  
-* Update on IGC 11.7 Event Mapper and IGC Connector that IGC team has implemented.
+* Virtual Data Connector diagram
+
