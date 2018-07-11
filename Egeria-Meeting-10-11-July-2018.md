@@ -27,7 +27,8 @@
           performance testing (benchmarking on speed and volume).
         * Version number for the testing. e.g. "Version 1 compliant". Group of consumers that should also take part in 
           the test creation.
-        * _Virtualiser_ will sit in the adapters/open-connectors/governance-daemon-connectors/view-generator-connectors. TO DO: Review and polish out the structure “connector – plugin piece with logic - connector.
+        * _Virtualiser_ will sit in the egeria/open-metadata-implementation/governance-servers/virtualiser
+And connectors in adapters/open-connectors/governance-daemon-connectors/view-generator-connectors. TO DO: Review and polish out the structure “connector – plugin piece with logic - connector.
         * _Samples_(for developer to start with) integration and configuration.
         * _Demos_ (for the end users). Provide a docker container.
         * Mandy will move the compliance pack from data-governace space to Egeria
