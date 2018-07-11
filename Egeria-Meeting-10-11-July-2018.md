@@ -60,6 +60,10 @@
 * Discussion on Open Source Summit in Vancouver. 
     * What pieces would we like to demo?
     * Work group to prepare for summit.
+* Speaking opportunities and meetups
+ 
 * Open Source Best Practices 
 * Lineage
+    * Need for the clear use cases for lineage
+    * Jira has been opened to address two main starting point for lineage work.
 * Update on IGC 11.7 Event Mapper and IGC Connector that IGC team has implemented.
