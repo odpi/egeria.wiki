@@ -69,7 +69,6 @@ And connectors in adapters/open-connectors/governance-daemon-connectors/view-gen
 | Before Strata meetup, NY | 11 September 2018| Evening meetup 18-20h, ING office.  Mandy, 1-2 ING. Audience: mixed, fintech, data governance.|
 | Dreamforce, SFO | 25-28 September 2018 |  |
 | Open Fintech, NY | 10-11 October 2018 |  |
-| Dataversity, Chicago | 8-11 October 2018 | Meetup |
 | OSS Europe, Edinburgh | 22 -24 October 2018 | Meetup |
 | IBM THINK | February 2019 | 2 Meet the experts sessions. Hands on  Glossary|
 | Strata, SF  | March 25-28 2019 |  |
@@ -77,6 +76,7 @@ And connectors in adapters/open-connectors/governance-daemon-connectors/view-gen
 | Global SAS Forum, Dallas | April 28 | Paper submission. Check if we can have a meetup. |
 | OSS, Japan |  |  |
 | Dataworks, Europe | April 2019|  |
+| Dataversity | 2019 | abstract and Meetup |
 
 | Meetups | Date | Additional Information |
 | --- | --- | --- |
