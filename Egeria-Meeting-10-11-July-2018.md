@@ -84,8 +84,8 @@
 | Bucharest |  | BOX days 2019 March |
  
 * Open Source Best Practices 
-    * Get the release process documented
-
+    * Get the release process documented.
+    * additional Jira will be added by Mandy.
 
 * Lineage
     * Need for the clear use cases for lineage.
