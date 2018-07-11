@@ -71,9 +71,16 @@
 | Dataversity, Chicago | 8-11 October 2018 | Meetup |
 | OSS Europe, Edinburgh | 22 -24 October 2018 | Meetup |
 | IBM THINK | February 2019 | 2 Meet the experts sessions. Hands on  Glossary|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
  
 * Open Source Best Practices 
+    * Get the release process documented
+
+
 * Lineage
     * Need for the clear use cases for lineage.
     * EGERIA-14 Design Lineage for Egeria, EGERIA-15 Create specification for operational lineage in Egeria.
