@@ -61,9 +61,21 @@
     * What pieces would we like to demo?
     * Work group to prepare for summit.
 * Speaking opportunities and meetups
+
+| Event | Date | Additional Information |
+| --- | --- | --- |
+| OSS Vancouver  | 28 August 2018 | Mandy, David, Nigel, Ferd, Maryna. Expected audience: developer community|
+| Before Strata meetup, NY | 11 September 2018| Evening meetup 18-20h, ING office.  Mandy, 1-2 ING. Audience: mixed, fintech, data governance.|
+| Dreamforce, SFO | 25-28 September 2018 |  |
+| Open Fintech, NY | 10-11 October 2018 |  |
+| Dataversity, Chicago | 8-11 October 2018 | Meetup |
+| OSS Europe, Edinburgh | 22 -24 October 2018 | Meetup |
+| IBM THINK | February 2019 | 2 Meet the experts sessions. Hands on  Glossary|
+
  
 * Open Source Best Practices 
 * Lineage
-    * Need for the clear use cases for lineage
-    * Jira has been opened to address two main starting point for lineage work.
+    * Need for the clear use cases for lineage.
+    * EGERIA-14 Design Lineage for Egeria, EGERIA-15 Create specification for operational lineage in Egeria.
+    * We will have a lineage dedicated session during August Egeria meeting in Bucharest.  
 * Update on IGC 11.7 Event Mapper and IGC Connector that IGC team has implemented.
