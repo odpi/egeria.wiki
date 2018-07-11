@@ -71,11 +71,17 @@
 | Dataversity, Chicago | 8-11 October 2018 | Meetup |
 | OSS Europe, Edinburgh | 22 -24 October 2018 | Meetup |
 | IBM THINK | February 2019 | 2 Meet the experts sessions. Hands on  Glossary|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Strata, SF  | March 25-28 2019 |  |
+| Strata, London | April 29-May 2019 |  |
+| Global SAS Forum, Dallas | April 28 | Paper submission. Check if we can have a meetup. |
+| OSS, Japan |  |  |
+| Dataworks, Europe | April 2019|  |
 
+| Meetups | Date | Additional Information |
+| --- | --- | --- |
+| London |  |  |
+| Amsterdam |  |  |
+| Bucharest |  | BOX days 2019 March |
  
 * Open Source Best Practices 
     * Get the release process documented
