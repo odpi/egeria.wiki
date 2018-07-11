@@ -94,3 +94,4 @@ And connectors in adapters/open-connectors/governance-daemon-connectors/view-gen
     * We will have a lineage dedicated session during August Egeria meeting in Bucharest.  
 * Virtual Data Connector diagram
 
+![vdc architecture flow july 10](https://user-images.githubusercontent.com/40057799/42580963-04c1dd52-852c-11e8-93f5-9e8a5c74069a.jpg)
