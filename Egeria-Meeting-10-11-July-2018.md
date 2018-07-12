@@ -51,7 +51,7 @@ And connectors in adapters/open-connectors/governance-daemon-connectors/view-gen
 * Governance Engine OMAS deep dive.
 * Subject Area OMAS update.
 * Atlas Local Connector state update. Progress on code split.  
-    * Graham will work on the  
+    *  
 
 ## Wednesday 11 July 2018
 ### Attendees
