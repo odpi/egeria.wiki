@@ -66,7 +66,7 @@ And connectors in adapters/open-connectors/governance-daemon-connectors/view-gen
 | Event | Date | Additional Information |
 | --- | --- | --- |
 | OSS Vancouver  | 28 August 2018 | Mandy, David, Nigel, Ferd, Maryna. Expected audience: developer community|
-| Before Strata meetup, NY | 11 September 2018| Evening meetup 18-20h, ING office.  Mandy, 1-2 ING. Audience: mixed, fintech, data governance.|
+| Before Strata meetup, NY | 11 September 2018| Evening meetup 18-20h, ING office.  Mandy, Mike + 1 ING. Audience: mixed, fintech, data governance.|
 | Dreamforce, SFO | 25-28 September 2018 |  |
 | Open Fintech, NY | 10-11 October 2018 |  |
 | OSS Europe, Edinburgh | 22 -24 October 2018 | Meetup |
