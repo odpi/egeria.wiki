@@ -1,9 +1,11 @@
 # Egeria Meeting 21st-23rd August 2018
 
 ## 21st August 2018
+9h - 17h
 ### Preliminary Agenda
 
 ## 22nd August 2018
+9h - 17h
 ### Preliminary Agenda
 * Lineage
 
