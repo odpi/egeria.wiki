@@ -15,5 +15,5 @@
 ### Preliminary Agenda
 * Testing:
     * Go through the test findings in the SonarQube to make sure that hight duplicate code is indeed false positive.
-    * Decide on the Testing framework/platform for Egeria 
+    * Decide on the Testing framework/tool to check our code 
         * SonarQube as a suggestion(Lesser GNU General Public License), needs to checked if possible from licensing perspective
