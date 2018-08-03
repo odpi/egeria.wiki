@@ -3,7 +3,7 @@
 ## 21st August 2018
 9h - 17h
 ### Preliminary Agenda
-
+* Dry run Egeria & VDC Vancouver demo
 ## 22nd August 2018
 9h - 17h
 ### Preliminary Agenda
