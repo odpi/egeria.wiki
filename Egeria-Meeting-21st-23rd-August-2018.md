@@ -13,6 +13,7 @@
 ## 21rd August 2018
 9h - 16h
 ### Preliminary Agenda
+* Models and Open Metadata
 * Testing:
     * Go through the test findings in the SonarQube to make sure that hight duplicate code is indeed false positive.
     * Decide on the Testing framework/tool to check our code 
