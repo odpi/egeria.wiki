@@ -10,6 +10,7 @@
 9h - 17h
 ### Preliminary Agenda
 * Lineage
+* Metadata tag for “Trustworthiness”. What does it mean? How do we determine trustworthiness and how do we represent it?
 
 
 ## 21rd August 2018
