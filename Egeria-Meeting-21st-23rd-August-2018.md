@@ -3,8 +3,10 @@
 ## 21st August 2018
 9h - 17h
 ### Preliminary Agenda
-* Egeria & VDC Demo (current state).
+* Egeria & VDC Demo (current state & Vancouver demo).
 * What we missing from for the full flow.
+* Egeria security implementation. 
+* How we want to approach creating the OMAS compliance suites. 
 
 ## 22nd August 2018
 9h - 17h
