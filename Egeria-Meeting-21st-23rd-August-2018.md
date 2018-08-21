@@ -4,16 +4,20 @@
 9h - 17h
 ### Preliminary Agenda
 * Walk through the Vancouver OSS:
-Updated Vancouver OSS agenda order:
-11:30-13:00 Deep dive into the Egeria code (10 mins each)
-    * How to integrate a new repository <=== David 
-    * Design pattern for OMAS <=== David
-    * Structure of OMRS and its config options <=== Susan
-    * OCF? Data Connector and then its use in OMRS <=== Nigel
-    * How to integrate a new repository <=== David 
-    * Cohort setup, registration and exchange <=== Mandy
-    * Virtualizer and Ranger integrator <=== Nigel & Maryna
-    * Compliance test demo and philosophy <=== Mandy
+    * Updated Vancouver OSS agenda order:
+        * 09:30-10:15 What is open metadata and why do we need it <=== Ferd
+        * 10:15-10:45 Basic concepts and integration patterns <=== Maryna
+        * 10:45-11:00 Break
+        * 11:00-11:30 Demo of Egeria and Atlas <=== Ernie and Maryna
+        * 11:30-13:00 Deep dive into the Egeria code (10 mins each)
+            * How to integrate a new repository <=== David 
+            * Design pattern for OMAS <=== David
+            * Structure of OMRS and its config options <=== Susan
+            * OCF? Data Connector and then its use in OMRS <=== Nigel
+            * How to integrate a new repository <=== David 
+            * Cohort setup, registration and exchange <=== Mandy
+            * Virtualizer and Ranger integrator <=== Nigel & Maryna
+            * Compliance test demo and philosophy <=== Mandy
 
 * Egeria & VDC Demo (current state & Vancouver demo).
 * What we missing from for the full flow.
