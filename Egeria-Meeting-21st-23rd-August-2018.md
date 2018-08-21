@@ -4,9 +4,24 @@
 9h - 17h
 ### Preliminary Agenda
 * Egeria & VDC Demo (current state & Vancouver demo).
+* Walk through the Vancouver OSS:
+
+    * How to integrate a new repository <=== David 
+    * Design pattern for OMAS <=== David
+    * Structure of OMRS and its config options <=== Susan
+    * OCF? Data Connector and then its use in OMRS <=== Nigel
+    * How to integrate a new repository <=== David 
+    * Cohort setup, registration and exchange <=== Mandy
+    * Virtualizer and Ranger integrator <=== Nigel & Maryna
+    * Compliance test demo and philosophy <=== Mandy
+
+
+
 * What we missing from for the full flow.
 * Egeria security implementation. 
 * How we want to approach creating the OMAS compliance suites. 
+
+
 
 ## 22nd August 2018
 9h - 17h
