@@ -18,6 +18,27 @@
             * Cohort setup, registration and exchange <=== Mandy
             * Virtualizer and Ranger integrator <=== Nigel & Maryna
             * Compliance test demo and philosophy <=== Mandy
+        13:00-14:00 Lunch
+        14:00-15:30 Egeria roadmap and brainstorm meeting(Mandy)
+            * New requirements/Use cases
+                * Lineage.
+                * Sharing data and metadata between the organization.
+                * Sharing metadata from BI tools. 
+                * Plugability (what tools should be integrated with Open Metadata).
+                * What OMASes are still needed and priorities to be developed.
+                * Automatic metadata discovery.
+               * Automatic stewardship.
+            * New products to integrate eg tools - identify tools and also talk about integration options
+            * Teaching materials and tutorials - what do we need?
+            * Roadmap - presentation and discussion
+            * Regional considerations - being both global and local
+        15:30-16:00 Summary, readout and next steps
+            Room setup change.
+        18:00-19:30 Meet the experts social (beer, pizza, posters, demos, whiteboards)
+
+
+
+
 
 * Egeria & VDC Demo (current state & Vancouver demo).
 * What we missing from for the full flow.
