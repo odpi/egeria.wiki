@@ -10,7 +10,6 @@
         * 10:45-11:00 Break
         * 11:00-11:30 Demo of Egeria and Atlas <=== Ernie and Maryna
         * 11:30-13:00 Deep dive into the Egeria code (10 mins each)
-            * How to integrate a new repository <=== David 
             * Design pattern for OMAS <=== David
             * Structure of OMRS and its config options <=== Susan
             * OCF? Data Connector and then its use in OMRS <=== Nigel
