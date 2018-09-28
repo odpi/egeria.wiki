@@ -6,6 +6,7 @@
 * Updates from everyone
 * Walk through points for Cognos and Big SQL
 * Update on the common dev and demo environment
+* Issue tracker and spring capabilities for the Egeria.
 * Milestones and frequencies for next releases
 * Lineage discussion
     * Item:
