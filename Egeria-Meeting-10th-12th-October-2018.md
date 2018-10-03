@@ -1,4 +1,4 @@
-# Egeria Meeting 10th-13th October 2018
+# Egeria Meeting 10th-12th October 2018
 
 ## 10th October 2018
 9h - 17h
