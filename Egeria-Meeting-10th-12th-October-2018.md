@@ -20,6 +20,11 @@
 9h - 17h
 ### Preliminary Agenda
 * 9h - 12:15h Lineage discussion (continuation)
+* OMRS Updates
+  * Instance provenance
+  * Effectivity dating
+* OMAS validation of Cohort
+* Governance OMASs Update
 * Topics for next workshop (November, SAS, NC)
 * 12:15h - 13h Lunch
 * 13h - 17h Open Metadata type system and models deep dive
