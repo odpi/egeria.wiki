@@ -8,6 +8,7 @@
     * Start-up OMAS:
     * "Zone discovery"/"Tell me what" OMAS:
     * "Delta" OMAS: 
+* Authentication for APIs
 * Walk through points for Cognos and Big SQL
 * Update on the common dev and demo environment
 * Issue tracker and spring capabilities for the Egeria.
