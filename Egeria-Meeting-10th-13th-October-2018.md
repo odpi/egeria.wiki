@@ -1,9 +1,13 @@
-# Egeria Meeting 10th-12th October 2018
+# Egeria Meeting 10th-13th October 2018
 
 ## 10th October 2018
 9h - 17h
 ### Preliminary Agenda
 * Updates from everyone
+* OMASes:
+    * Start-up OMAS:
+    * "Zone discovery"/"Tell me what" OMAS:
+    * "Delta" OMAS: 
 * Walk through points for Cognos and Big SQL
 * Update on the common dev and demo environment
 * Issue tracker and spring capabilities for the Egeria.
