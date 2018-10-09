@@ -2,14 +2,27 @@
 
 ## 10th October 2018
 9h - 17h
-### Preliminary Agenda
-* Updates from everyone
+### Agenda
+* Updates from everyone:
+    * MS PowerBI hackathon
+        * demo:
+        * open points:
+    * Updates/open points on the components:
+        * IV OMAS:
+        * Subject Area OMAS:
+        * GE OMAS:
+        * IV OMAS:
+        * IGC Event Mapper/Connector:
+        * Atlas:
+        * OMRS, Compliancy pack
+        * Virtualizer
+    * meet new team members Raluca and Yuefeng
 * OMASes:
     * Start-up OMAS:
     * "Zone discovery"/"Tell me what" OMAS:
     * "Delta" OMAS: 
 * Authentication for APIs
-* Walk through points for Cognos and Big SQL
+* Walk through points for Cognos and Big SQL(short)
 * Update on the common dev and demo environment
 * Issue tracker and spring capabilities for the Egeria.
 * Milestones and frequencies for next releases
@@ -18,7 +31,7 @@
 
 ## 11th October 2018
 9h - 17h
-### Preliminary Agenda
+### Agenda
 * 9h - 12:15h Lineage discussion (continuation)
 * OMRS Updates
   * Instance provenance
