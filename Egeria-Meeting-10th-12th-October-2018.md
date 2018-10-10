@@ -35,6 +35,7 @@
     * behaviour of OMASes in certain situations
     * 
 * To fix in OMRS picking up the sub-assets that is not working 
+* GE OMAS: provide assets structures 
 
 
 ## 11th October 2018
