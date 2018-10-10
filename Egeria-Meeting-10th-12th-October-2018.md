@@ -29,10 +29,13 @@
 * Lineage discussion
     * Item:
 
+**To Do:**
 * Best practices for OMASes:
     * exceptions when OMASes sees inconsistencies
     * behaviour of OMASes in certain situations
     * 
+* To fix in OMRS picking up the sub-assets that is not working 
+
 
 ## 11th October 2018
 9h - 17h
