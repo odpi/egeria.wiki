@@ -11,7 +11,7 @@
         * IV OMAS:
         * Subject Area OMAS:
         * GE OMAS:
-        * IV OMAS:
+        * Asset Catalog OMAS:
         * IGC Event Mapper/Connector:
         * Atlas:
         * OMRS, Compliancy pack
