@@ -5,7 +5,7 @@
 ### Agenda
 * Updates from everyone:
     * MS PowerBI hackathon
-        * demo:
+        * demo: --- moved to afternoon
         * open points:
     * Updates/open points on the components:
         * IV OMAS:
