@@ -29,6 +29,11 @@
 * Lineage discussion
     * Item:
 
+* Best practices for OMASes:
+    * exceptions when OMASes sees inconsistencies
+    * behaviour of OMASes in certain situations
+    * 
+
 ## 11th October 2018
 9h - 17h
 ### Agenda
