@@ -55,6 +55,6 @@
 
 ## 12th October 2018
 9h - 16:30h
-### Preliminary Agenda
-* Code quality and code duplication  (review of SonarQube): Go through the test findings in the SonarQube to make sure that hight duplicate code is indeed false positive
-    * Item:
+### Agenda
+* SonarQube
+*Atlas OMRS Connector
