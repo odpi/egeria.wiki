@@ -57,4 +57,4 @@
 9h - 16:30h
 ### Agenda
 * SonarQube
-*Atlas OMRS Connector
+* Atlas OMRS Connector
