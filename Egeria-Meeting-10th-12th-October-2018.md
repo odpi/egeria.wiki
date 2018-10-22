@@ -2,6 +2,22 @@
 
 ## 10th October 2018
 9h - 17h
+
+### Attendees
+* Mandy Chessell 
+* David Radley 
+* Nigel Jones 
+* Ferd Scheepers
+* Maryna Strelchuk 
+* Mike Nicpan 
+* Bogdan-Mihail Sava
+* Jing Zhou
+* Ruxandra-Gabriela Rosu
+* Guy Ackermans
+* Chris Replogle
+* Daniela Otelea
+* Raluca Popa
+
 ### Agenda
 * Updates from everyone:
     * MS PowerBI hackathon
