@@ -22,7 +22,7 @@
 ### Agenda
 * 8:45- 9:00 coffee and settling in the room
 * 9:00 - Current Progress Updates from everyone
-    9-12h
+9-12h
     * Mandy
     * Graham
     * David
