@@ -30,11 +30,12 @@
     * Event mapper & Virtualizer - Yuefeng
     * POCs update - Jing
     * Asset Catalog - Daniela
+    12:30-16h
     * Security and Governance (current status and refinement, as long as needed):
     * Tag sync - Nigel
     * Algorithm for traversing the open metadata structure for the classification/tags - Nigel
     * Other aspects needed to be discussed - Nigel
     * Gaian Plugin LDAP look up - Daniela
-    
-    
+
+16h-17:00h    
 THINK 2019 preparation discussion
