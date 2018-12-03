@@ -22,7 +22,7 @@
 ### Agenda
 * 8:45- 9:00 coffee and settling in the room
 * 9:00 - Current Progress Updates from everyone
-9-12h
+*9-12h
     * Mandy
     * Graham
     * David
@@ -30,7 +30,7 @@
     * Event mapper & Virtualizer - Yuefeng
     * POCs update - Jing
     * Asset Catalog - Daniela
-    12:30-16h
+    *12:30-16h
     * Security and Governance (current status and refinement, as long as needed):
     * Tag sync - Nigel
     * Algorithm for traversing the open metadata structure for the classification/tags - Nigel
