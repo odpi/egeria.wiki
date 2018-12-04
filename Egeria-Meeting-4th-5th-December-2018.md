@@ -30,6 +30,7 @@
     * Event mapper & Virtualizer - Yuefeng
     * POCs update - Jing
     * Asset Catalog - Daniela
+    * Software Developer OMAS - Guy 
 * 12:30-16h
     * Security and Governance (current status and refinement, as long as needed):
     * Tag sync - Nigel
