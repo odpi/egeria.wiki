@@ -47,6 +47,7 @@ THINK 2019 preparation discussion
 ## 4th December 2018
 8:45- 9:00 coffee and settling in the room
 9:00 on
+* Representing policies in Egeria 
 * Chris Grote:
    Update on Event mapper for 11.5
      Describing (documenting) the Egeria type system (hoping to have a draft we can review     by then). * * * * * Objective: make it easier for teams building adapters or the like for their own     metadata repositories to quickly get started
