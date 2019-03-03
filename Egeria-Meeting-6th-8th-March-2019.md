@@ -16,6 +16,7 @@
 * Guy Ackermans
 * Daniela Otelea
 * Raluca Popa
+* to be completed 
 
 ### Agenda
 
