@@ -50,9 +50,9 @@ Day 2: 6th of March
  
 * Spine Objects and Subject Area and classification resolvent.
 * Masking
-        * Think about the way to let BI Tool know that the data might be masked. Can we do it through the call to OMAS?
+    * Think about the way to let BI Tool know that the data might be masked. Can we do it through the call to OMAS?
 * Tag all schemas?
-        * Security officer OMAS (security team to look at how security) to do the tagging on schemas--- configure how schemas are managed from policies perspective -----after GE OMAS gets notification --- configure Ranger?
+    * Security officer OMAS (security team to look at how security) to do the tagging on schemas--- configure how schemas are managed from policies perspective -----after GE OMAS gets notification --- configure Ranger?
  
 
 ## 7th March 2019
