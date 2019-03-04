@@ -20,10 +20,12 @@
 
 ### Agenda
 
-* Asset Lineage - Current state. Further plan and user story details. (Guy, Jing, Maryna)
-* Initial Load mechanism/OMAS (11-12 or Thursday) (All)
+* Asset Lineage - Current state. Further plan and user story details. (Guy, Jing, Maryna).
+* Zoning of assets.
+* Control of replication across the cohort.
+* Initial Load mechanism/OMAS (11-12 or Thursday) (All).
 * Searches – How do we improve search performance. Elastic search: seeding and scoping ? (Bogdan, All)
-* Staying/Getting back in sync with Open Metadata(All)
+* Staying/Getting back in sync with Open Metadata(All).
     * When one of the components are not available, but other are publishing or calling information, how do we get in sync?  
  
 * IV OMAS (Ruxandra,All)
@@ -33,7 +35,7 @@ creating views takes to many calls. Way to improve this…
         * Cognos – wants it all ?
         * Which way we go?
  
-* UI + Asset consumer integration (Bogdan,All)
+* UI + Asset consumer integration + OCF overview (Bogdan,Mandy, All)
 * OMAG platform security/secure APIs
 * OMASes + Use Cases
     * Data Engine OMAS - define user stories in advance to have better pictures (Raluca, All)
