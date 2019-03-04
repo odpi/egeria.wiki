@@ -20,7 +20,7 @@
 
 ### Agenda
 
-* Asset Lineage - Current state. Further plan and details. (Guy, Jing)
+* Asset Lineage - Current state. Further plan and user story details. (Guy, Jing, Maryna)
 * Initial Load mechanism/OMAS (11-12 or Thursday) (All)
 * Searches – How do we improve search performance. Elastic search: seeding and scoping ? (Bogdan, All)
 * Staying/Getting back in sync with Open Metadata(All)
