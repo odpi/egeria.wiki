@@ -1,6 +1,5 @@
 ### Next Meetings
 * **11th-13th June 2019 9:00 to 17:00 Amsterdam,The Netherlands local time**
-* [15th-16th July 2019 9:00 to 17:00 Cary, NC, USA local time] (https://github.com/odpi/egeria/wiki/Egeria-Meeting-15th-16th-July-2019)
 * [15th-16th July 2019 9:00 to 17:00 Cary, NC, USA local time](https://github.com/odpi/egeria/wiki/Egeria-Meeting-15th-16th-July-2019)
 
 
