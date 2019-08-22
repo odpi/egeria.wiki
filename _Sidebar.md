@@ -1,5 +1,5 @@
 ### Next Meetings
-* [28th-30th August 2019 9:00 to 17:00 Bucharest, Romania local time](https://github.com/odpi/egeria/wiki/Egeria-Meeting-28th-30th-August-2019)
+* [Egeria Meeting 28th-30th August 2019 9:00 to 17:00 Bucharest, Romania local time](https://github.com/odpi/egeria/wiki/Egeria-Meeting-28th-30th-August-2019)
 
 ### Previous meeting minutes:
 * [Egeria Meeting 15th-16th July 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-15th-16th-July-2019)
