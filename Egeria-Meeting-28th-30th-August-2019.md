@@ -19,7 +19,7 @@
 ### Agenda
 ## 28th August 2019
 ### Day 1: Deep Dive of Components and Technical Updates
-####Morning Session: 
+#### Morning Session: 
 * Data Platform OMAS
 Apache Cassandra Integration Design and Demo
 * Governance and Security
@@ -27,7 +27,7 @@ Security Officer OMAS – processing of new events
 Synchronisation mechanism between external policies enforcement tools and metadata repository – Access and Tag Based Policies.
 Gaian Plug-in dependency issue
 * OMRS find method syntax
-####Afternoon Session: 
+#### Afternoon Session: 
 
 ## 29th August 2019
 ### Day 2: Architecture Discussion
