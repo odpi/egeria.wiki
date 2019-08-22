@@ -48,8 +48,9 @@
 * Open Metadata types: SchemaType AND SchemaAttribute optimization
 #### Afternoon Session: 
 * Stewardship Server
-* Open Metadata types: Versioning(https://github.com/odpi/egeria/issues/1367)
+* Open Metadata types: Versioning and Patch Mechanism(https://github.com/odpi/egeria/issues/1367)
 * Representing data ownership
+* Migration steps for getting Egeria in production in ING
 * UI Update, Demo & Discussion
 
 
@@ -62,3 +63,4 @@
   * Data Security & Governance with Egeria
 #### Afternoon Session: 
 * Github review and PR size workflow optimization 
+* Feedback Session: how can we make a better Egeria team
