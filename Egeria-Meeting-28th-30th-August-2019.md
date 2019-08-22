@@ -21,16 +21,44 @@
 ### Day 1: Deep Dive of Components and Technical Updates
 #### Morning Session: 
 * Data Platform OMAS
-Apache Cassandra Integration Design and Demo
+** Apache Cassandra Integration Design and Demo
 * Governance and Security
-Security Officer OMAS – processing of new events
-Synchronisation mechanism between external policies enforcement tools and metadata repository – Access and Tag Based Policies.
-Gaian Plug-in dependency issue
+** Security Officer OMAS – processing of new events
+** Synchronisation mechanism between external policies enforcement tools and metadata repository – Access and Tag Based Policies.
+** Gaian Plug-in dependency issue
 * OMRS find method syntax
 #### Afternoon Session: 
+* Glossary View OMAS Demo and Updates
+* Ruxandra: Information View OMAS
+** Update of current progress after registration and using external methods
+** Discussion on open source BI (Apache Superset) tool integration
+* UI Integration with Asset Consumer & Asset Owner
+** How do we use Asset Consumer and Asset Owner to get to connection for UI
+** How to get the connection object and where to store the user and password?
+* Automated Deployment & Configuration for Egeria
+* Code Security Review & Quality Test
+
 
 ## 29th August 2019
 ### Day 2: Architecture Discussion
+#### Morning Session: 
+* Lineage Group Update for ING Use Case
+** End-to-end Demo with component update
+** Questions and discussions for Lineage to be production ready
+* Open Metadata types: SchemaType AND SchemaAttribute optimization
+#### Afternoon Session: 
+* Stewardship Server
+* Open Metadata types: Versioning(https://github.com/odpi/egeria/issues/1367)
+* Representing data ownership
+* UI Update, Demo & Discussion
+
 
 ## 30th August 2019
 ### Day 3: Focus Group / Community Session
+#### Morning Session: 
+* Feedback update from San Diego Community Session
+* Focus Group Session for ING Tech Romania
+** Exploration of Data Lineage with Egeria
+** Data Security & Governance with Egeria
+#### Afternoon Session: 
+* Github review and PR size workflow optimization 
