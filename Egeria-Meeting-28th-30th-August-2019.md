@@ -58,7 +58,7 @@
 ## 30th August 2019
 ### Day 3: Focus Group / Community Session
 #### Morning Session: 
-* Feedback update from San Diego Community Session
+* Feedback update from San Diego Open Source Community Session
 * Focus Group Session for ING Tech Romania
   * Exploration of Data Lineage with Egeria
   * Data Security & Governance with Egeria
