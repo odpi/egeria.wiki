@@ -26,7 +26,7 @@
 * OMRS find method syntax
 #### Afternoon Session: 
 * Glossary View OMAS Demo and Updates
-* Ruxandra: Information View OMAS
+* Information View OMAS
   * Update of current progress after registration and using external methods
   * Discussion on open source BI (Apache Superset) tool integration
 * UI Integration with Asset Consumer & Asset Owner
@@ -46,7 +46,7 @@
 * Lineage Group Update for ING Use Case
   * End-to-end Demo with component update
   * Questions and discussions for Lineage to be production ready
-* Open Metadata types: SchemaType AND SchemaAttribute optimization
+* Open Metadata types: SchemaType AND SchemaAttribute optimisation
 #### Afternoon Session: 
 * Stewardship Server
 * Open Metadata types: Versioning and Patch Mechanism(https://github.com/odpi/egeria/issues/1367)
@@ -63,5 +63,6 @@
   * Exploration of Data Lineage with Egeria
   * Data Security & Governance with Egeria
 #### Afternoon Session: 
-* Github review and PR size workflow optimization 
+* Github review and PR size workflow optimisation
+* Discovery Service Use Case for ING Wholesale Banking Advanced Analytics   
 * Feedback Session: how can we make a better Egeria team
