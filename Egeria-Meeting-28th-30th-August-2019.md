@@ -44,8 +44,8 @@
 ### Day 2: Architecture Discussion
 #### Morning Session: 
 * Lineage Group Update for ING Use Case
-  * End-to-end Demo with component update
-  * Questions and discussions for Lineage to be production ready
+  * End-to-end Demo with each component's update
+  * Questions and discussions for lineage to be production ready
 * Open Metadata types: SchemaType AND SchemaAttribute optimisation
 #### Afternoon Session: 
 * Stewardship Server
