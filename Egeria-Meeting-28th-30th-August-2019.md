@@ -20,12 +20,9 @@
 ## 28th August 2019
 ### Day 1: Deep Dive of Components and Technical Updates
 #### Morning Session: 
-* Data Platform OMAS
-  * Apache Cassandra Integration Design and Demo
-* Governance and Security
-  * Security Officer OMAS – processing of new events
-  * Synchronisation mechanism between external policies enforcement tools and metadata repository – Access and Tag Based Policies.
-  * Gaian Plug-in dependency issue
+* Automated Deployment & Configuration for Egeria
+* Test Strategy for ING Putting Egeria in Production 
+* Code Security Review & Quality Test
 * OMRS find method syntax
 #### Afternoon Session: 
 * Glossary View OMAS Demo and Updates
@@ -35,8 +32,12 @@
 * UI Integration with Asset Consumer & Asset Owner
   * How do we use Asset Consumer and Asset Owner to get to connection for UI
   * How to get the connection object and where to store the user and password?
-* Automated Deployment & Configuration for Egeria
-* Code Security Review & Quality Test
+* Data Platform OMAS
+  * Apache Cassandra Integration Design and Demo
+* Governance and Security
+  * Security Officer OMAS – processing of new events
+  * Synchronisation mechanism between external policies enforcement tools and metadata repository – Access and Tag Based Policies.
+  * Gaian Plug-in dependency issue
 
 
 ## 29th August 2019
