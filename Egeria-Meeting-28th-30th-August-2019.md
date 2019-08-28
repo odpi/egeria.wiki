@@ -14,7 +14,7 @@
 * Guy Ackermans
 * Cong Chen
 * Raluca Popa
-* to be complete
+* Moya Brannan 
 
 ### Agenda
 ## 28th August 2019
