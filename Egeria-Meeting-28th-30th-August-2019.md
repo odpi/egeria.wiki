@@ -23,7 +23,6 @@
 * ING production target for Egeria lineage use case
 * Automated Deployment & Configuration for Egeria
 * Test Strategy for ING Putting Egeria in Production 
-* Code Security Review & Quality Test
 * OMRS find method syntax
 #### Afternoon Session: 
 * Glossary View OMAS Demo and Updates
