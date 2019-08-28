@@ -43,10 +43,10 @@
 ## 29th August 2019
 ### Day 2: Architecture Discussion
 #### Morning Session: 
+* Open Metadata types: SchemaType and SchemaAttribute optimisation
 * Lineage Group Update for ING Use Case
   * End-to-end Demo with each component's update
   * Questions and discussions for lineage to be production ready
-* Open Metadata types: SchemaType AND SchemaAttribute optimisation
 #### Afternoon Session: 
 * Stewardship Server
 * Open Metadata types: Versioning and Patch Mechanism(https://github.com/odpi/egeria/issues/1367)
