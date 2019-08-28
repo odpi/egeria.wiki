@@ -20,6 +20,7 @@
 ## 28th August 2019
 ### Day 1: Deep Dive of Components and Technical Updates
 #### Morning Session: 
+* ING production target for Egeria lineage use case
 * Automated Deployment & Configuration for Egeria
 * Test Strategy for ING Putting Egeria in Production 
 * Code Security Review & Quality Test
