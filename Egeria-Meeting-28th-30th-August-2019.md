@@ -65,4 +65,4 @@
 #### Afternoon Session: 
 * Github review and PR size workflow optimisation
 * Discovery Service Use Case for ING Wholesale Banking Advanced Analytics   
-* Feedback Session: how can we make a better Egeria team
+* Feedback Session: how can we build a better Egeria Community
