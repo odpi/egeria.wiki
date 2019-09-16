@@ -10,7 +10,7 @@
 * Guy Ackermans
 * Cong Chen
 * Moya Brannan 
-*Chris Replogle
+* Chris Replogle
 
 ### Agenda
 ## 1st october 2019
