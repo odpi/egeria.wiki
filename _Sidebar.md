@@ -1,6 +1,6 @@
 ### Next Meetings
 * [Egeria Meeting October 2019 9:00 to 17:00 Amsterdam, The Netherlands local time](https://github.com/odpi/egeria/wiki/Egeria-Meeting-October-1st-2nd-October-2019)
-* [Egeria Meeting 28th-30th August 2019 9:00 to 17:00 Bucharest, Romania local time](https://github.com/odpi/egeria/wiki/Egeria-Meeting-October-1st-2nd-October-2019)
+* [Egeria Meeting October 2019 9:00 to 17:00 Amsterdam, The Netherlands local time](https://github.com/odpi/egeria/wiki/Egeria-Meeting-October-1st-2nd-October-2019)
 
 ### Previous meeting minutes:
 * [Egeria Meeting 28th-30th August 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-28th-30th-August-2019)
