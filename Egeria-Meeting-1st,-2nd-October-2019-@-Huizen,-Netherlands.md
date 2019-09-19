@@ -23,10 +23,12 @@
 #### Afternoon Session:
 * Review changes to Asset zones and recent Asset management content
 * Lineage Group: Demo of ING Lineage Use Case end-to-end workflow
-  * Data Engine Proxy update and Data Engine OMAS update & demo
-  * Egeria Graph Repository update & demo
-  * Asset Lineage & Open Lineage Services update & demo
-  * Asset Search & Lineage UI update & demo
+  * Data Engine Proxy update and Data Engine OMAS 
+    * New OM type of Process Template
+  * Egeria Graph Repository 
+    * Integration with Cassandra and ElasticSearch 
+  * Asset Lineage & Open Lineage Services 
+  * Asset Search & Lineage UI 
 * Release 1.1 - when should we cut this
 * Review the process of adding new dependencies to ensure security
 ## 2nd October 2019
