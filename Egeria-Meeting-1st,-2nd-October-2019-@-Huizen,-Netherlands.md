@@ -18,8 +18,8 @@
 ### Day 1: 
 #### Morning Session: 
 * Review new process for updating open metadata types
-* Education how the platform services work 
 * Review the schema attribute/type changes 
+* Education how the platform services work 
 
 #### Afternoon Session:
 * Review changes to Asset zones and recent Asset management content
