@@ -32,7 +32,8 @@
 ## 2nd October 2019
 ### Day 2: 
 #### Morning Session: 
-* Update from SAS and Egeria integration
+* Update from SAS and Egeria integration or use case
+* Update from Ferd/ING and Egeria integration or use case
 * Review of governance and security flows
   * Closer look at the “magic algorithm” sitting at the connector for security officer
 #### Afternoon Session:
