@@ -11,6 +11,7 @@
 * Cong Chen
 * Moya Brannan 
 * Chris Replogle
+* to be completed
 
 ### Agenda
 ## 1st october 2019
