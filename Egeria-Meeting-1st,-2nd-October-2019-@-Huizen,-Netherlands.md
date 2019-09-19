@@ -39,3 +39,4 @@
 * Multi-tenant UI discussion
   * Discuss customised static resource per tenant
   * Discuss user stores and how this would work per tenant  
+* End Session: how can we make a better Egeria Community
