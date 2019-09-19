@@ -16,9 +16,26 @@
 ## 1st october 2019
 ### Day 1: 
 #### Morning Session: 
-#### Afternoon Session:
+* Review new process for updating open metadata types
+* Education how the platform services work 
+* Review the schema attribute/type changes 
 
-## 2nd october 2019
+#### Afternoon Session:
+* Review changes to Asset zones and recent Asset management content
+* Lineage Group: Demo of ING Lineage Use Case end-to-end workflow
+  * Data Engine Proxy update and Data Engine OMAS update & demo
+  * Egeria Graph Repository update & demo
+  * Asset Lineage & Open Lineage Services update & demo
+  * Asset Search & Lineage UI update & demo
+* Release 1.1 - when should we cut this
+* Review the process of adding new dependencies to ensure security
+## 2nd October 2019
 ### Day 2: 
 #### Morning Session: 
+* Update from SAS and Egeria integration
+* Review of governance and security flows
+  * Closer look at the “magic algorithm” sitting at the connector for security officer
 #### Afternoon Session:
+* Multi-tenant UI discussion
+  * Discuss customised static resource per tenant
+  * Discuss user stores and how this would work per tenant  
