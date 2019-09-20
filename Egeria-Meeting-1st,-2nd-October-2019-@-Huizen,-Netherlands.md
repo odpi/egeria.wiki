@@ -31,7 +31,12 @@
   * Asset Lineage & Open Lineage Services 
   * Asset Search & Lineage UI 
 * Release 1.1 - when should we cut this
-* Review the process of adding new dependencies to ensure security
+* Review the  to ensure security
+* Process of dependency management and security checks
+  * our policy for updating dependencies
+  * use of tools like dependabot
+  * reviewing security scan results
+  * adding additional checks into the mandatory build
 ## 2nd October 2019
 ### Day 2: 
 #### Morning Session: 
