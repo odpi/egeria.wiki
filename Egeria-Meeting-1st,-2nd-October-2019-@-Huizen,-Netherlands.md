@@ -15,7 +15,7 @@
 
 ### Agenda
 ## 1st october 2019
-### Day 1: 
+### Day 1: Components Update & Demo
 #### Morning Session: 
 * Review new process for updating open metadata types
 * Review the schema attribute/type changes 
@@ -37,7 +37,7 @@
   * reviewing security scan results
   * adding additional checks into the mandatory build
 ## 2nd October 2019
-### Day 2: 
+### Day 2: Architecture & Use Case Discussion
 #### Morning Session: 
 * Update from SAS and Egeria integration or use case
 * Update from Ferd/ING and Egeria integration or use case
