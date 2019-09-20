@@ -44,7 +44,11 @@
 * Review of governance and security flows
   * Closer look at the “magic algorithm” sitting at the connector for security officer
 #### Afternoon Session:
-* Multi-tenant UI discussion
+* Multi-tenant & UI architecture discussion
   * Discuss customised static resource per tenant
   * Discuss user stores and how this would work per tenant  
+  * Designing views and web components
+  * Using url for location
+  * Authorization for users based on profile
+  * Plugin mechanism for views and components
 * End Session: how can we make a better Egeria Community
