@@ -2,26 +2,30 @@
 
 ### Preliminary Attendees
 * Ferd Scheepers
+* Christopher Grote
 * Mandy Chessell 
 * David Radley 
 * Nigel Jones 
 * Maryna Strelchuk 
 * Mike Nicpan
 * Guy Ackermans
+* DimitriosMaimaris
 * Cong Chen
 * Moya Brannan 
 * Chris Replogle
-* to be completed
+* Bogdan-Mihail Sava
+* Ruxandra-Gabriela Rosu
+* Raluca Popa
 
 ### Agenda
-## 1st october 2019
+## 1st October 2019, 9:00 - 17:00
 ### Day 1: Components Update & Demo
-#### Morning Session: 
+#### Morning Session 9:00 - 12:00
 * Review new process for updating open metadata types
 * Review the schema attribute/type changes 
 * Education how the platform services work 
 
-#### Afternoon Session:
+#### Afternoon Session 13:00 - 17:00
 * Review changes to Asset zones and recent Asset management content
 * Lineage Group: Demo of ING Lineage Use Case end-to-end workflow
   * Data Engine Proxy update and Data Engine OMAS 
@@ -37,15 +41,15 @@
   * reviewing security scan results
   * adding additional checks into the mandatory build
 ## 2nd October 2019
-### Day 2: Architecture & Use Case Discussion
-#### Morning Session: 
+### Day 2: Architecture & Use Case Discussion 9:00 - 17:00
+#### Morning Session 9:00 - 12:00
 * Updates from Egeria integration or use case
   * SAS
   * IBM
   * ING
 * Review of governance and security flows
   * Closer look at the “magic algorithm” sitting at the connector for security officer
-#### Afternoon Session:
+#### Afternoon Session 13:00 - 17:00
 * Multi-tenant & UI architecture discussion
   * Discuss customised static resource per tenant
   * Discuss user stores and how this would work per tenant  
