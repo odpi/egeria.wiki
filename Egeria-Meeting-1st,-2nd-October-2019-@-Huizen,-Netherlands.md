@@ -6,6 +6,7 @@
 * Mandy Chessell 
 * David Radley 
 * Nigel Jones 
+* Graham Wallis
 * Maryna Strelchuk 
 * Mike Nicpan
 * Guy Ackermans
