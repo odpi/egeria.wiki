@@ -15,7 +15,6 @@
 * Chris Replogle
 * Bogdan-Mihail Sava
 * Ruxandra-Gabriela Rosu
-* Raluca Popa
 
 ### Agenda
 ## 1st October 2019, 9:00 - 17:00
