@@ -54,10 +54,10 @@
 * Education how the platform services work 
 #### Afternoon Session 13:00 - 17:00
 * DevOps OMAS Update
-* Release 1.1 - when should we cut this
 * Process of dependency management and security checks
   * our policy for updating dependencies
   * use of tools like dependabot
   * reviewing security scan results
   * adding additional checks into the mandatory build
+* Release 1.1 - when should we cut this
 * End Session: how can we make a better Egeria Community
