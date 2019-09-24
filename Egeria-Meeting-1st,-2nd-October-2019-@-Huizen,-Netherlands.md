@@ -7,6 +7,7 @@
 * David Radley 
 * Nigel Jones 
 * Graham Wallis
+* William Bittles
 * Maryna Strelchuk 
 * Mike Nicpan
 * Guy Ackermans
@@ -52,6 +53,7 @@
 * Review the schema attribute/type changes 
 * Education how the platform services work 
 #### Afternoon Session 13:00 - 17:00
+* DevOps OMAS Update
 * Release 1.1 - when should we cut this
 * Process of dependency management and security checks
   * our policy for updating dependencies
