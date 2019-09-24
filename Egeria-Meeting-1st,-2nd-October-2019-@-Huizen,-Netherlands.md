@@ -23,12 +23,12 @@
 ### Day 1: Architecture & Use Case Discussion
 #### Morning Session 9:00 - 12:00
 * Review changes to Asset zones and recent Asset management content
-* Lineage Group: Demo of ING Lineage Use Case end-to-end workflow
+* Lineage Group: Update of ING lineage use case & end-to-end workflow
   * Data Engine Proxy update and Data Engine OMAS 
-    * New OM type of Process Template
-  * Egeria Graph Repository 
-    * Integration with Cassandra and ElasticSearch 
   * Asset Lineage & Open Lineage Services 
+    * Design patterns for Open Lineage Services connectors
+  * Egeria Graph Repository 
+    * Integration with Cassandra and ElasticSearch
   * Asset Search & Lineage UI 
 
 #### Afternoon Session 13:00 - 17:00
