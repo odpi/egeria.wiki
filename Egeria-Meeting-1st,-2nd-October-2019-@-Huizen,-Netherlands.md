@@ -19,7 +19,7 @@
 
 ### Agenda
 ## 1st October 2019, 9:00 - 17:00
-### Day 1: Components Update & Demo
+### Day 1: Architecture & Use Case Discussion
 #### Morning Session 9:00 - 12:00
 * Review changes to Asset zones and recent Asset management content
 * Lineage Group: Demo of ING Lineage Use Case end-to-end workflow
@@ -46,7 +46,7 @@
   * Plugin mechanism for views and components
 
 ## 2nd October 2019
-### Day 2: Architecture & Use Case Discussion 9:00 - 17:00
+### Day 2:  Components Update, Operation & Security 9:00 - 17:00
 #### Morning Session 9:00 - 12:00
 * Review new process for updating open metadata types
 * Review the schema attribute/type changes 
