@@ -26,7 +26,7 @@
 * Lineage Group: Update of ING lineage use case & end-to-end workflow
   * Data Engine Proxy update and Data Engine OMAS 
   * Asset Lineage & Open Lineage Services 
-    * Design patterns for Open Lineage Services connectors
+    * Design patterns of connectors for Open Lineage Services
   * Egeria Graph Repository 
     * Integration with Cassandra and ElasticSearch
   * Asset Search & Lineage UI 
