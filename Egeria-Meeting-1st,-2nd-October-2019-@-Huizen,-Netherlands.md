@@ -10,7 +10,7 @@
 * Maryna Strelchuk 
 * Mike Nicpan
 * Guy Ackermans
-* DimitriosMaimaris
+* Dimitrios Maimaris
 * Cong Chen
 * Moya Brannan 
 * Chris Replogle
@@ -21,11 +21,6 @@
 ## 1st October 2019, 9:00 - 17:00
 ### Day 1: Components Update & Demo
 #### Morning Session 9:00 - 12:00
-* Review new process for updating open metadata types
-* Review the schema attribute/type changes 
-* Education how the platform services work 
-
-#### Afternoon Session 13:00 - 17:00
 * Review changes to Asset zones and recent Asset management content
 * Lineage Group: Demo of ING Lineage Use Case end-to-end workflow
   * Data Engine Proxy update and Data Engine OMAS 
@@ -34,22 +29,14 @@
     * Integration with Cassandra and ElasticSearch 
   * Asset Lineage & Open Lineage Services 
   * Asset Search & Lineage UI 
-* Release 1.1 - when should we cut this
-* Process of dependency management and security checks
-  * our policy for updating dependencies
-  * use of tools like dependabot
-  * reviewing security scan results
-  * adding additional checks into the mandatory build
-## 2nd October 2019
-### Day 2: Architecture & Use Case Discussion 9:00 - 17:00
-#### Morning Session 9:00 - 12:00
-* Updates from Egeria integration or use case
+
+#### Afternoon Session 13:00 - 17:00
+* Updates on Egeria integration or use case from each company
   * SAS
   * IBM
   * ING
 * Review of governance and security flows
   * Closer look at the “magic algorithm” sitting at the connector for security officer
-#### Afternoon Session 13:00 - 17:00
 * Multi-tenant & UI architecture discussion
   * Discuss customised static resource per tenant
   * Discuss user stores and how this would work per tenant  
@@ -57,4 +44,18 @@
   * Using url for location
   * Authorization for users based on profile
   * Plugin mechanism for views and components
+
+## 2nd October 2019
+### Day 2: Architecture & Use Case Discussion 9:00 - 17:00
+#### Morning Session 9:00 - 12:00
+* Review new process for updating open metadata types
+* Review the schema attribute/type changes 
+* Education how the platform services work 
+#### Afternoon Session 13:00 - 17:00
+* Release 1.1 - when should we cut this
+* Process of dependency management and security checks
+  * our policy for updating dependencies
+  * use of tools like dependabot
+  * reviewing security scan results
+  * adding additional checks into the mandatory build
 * End Session: how can we make a better Egeria Community
