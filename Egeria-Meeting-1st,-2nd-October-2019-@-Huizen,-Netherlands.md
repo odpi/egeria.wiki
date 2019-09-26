@@ -55,6 +55,7 @@
 * Education how the platform services work 
 #### Afternoon Session 13:00 - 17:00
 * DevOps OMAS Update
+* Conformance Tests Suite: what and how
 * Process of dependency management and security checks
   * our policy for updating dependencies
   * use of tools like dependabot
