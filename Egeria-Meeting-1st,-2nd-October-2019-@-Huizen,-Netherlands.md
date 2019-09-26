@@ -43,6 +43,7 @@
   * Discuss user stores and how this would work per tenant  
   * Designing views and web components
   * Using url for location
+  * Authorization approach: token vs session 
   * Authorization for users based on profile
   * Plugin mechanism for views and components
 
