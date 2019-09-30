@@ -24,7 +24,7 @@
 #### Morning Session 9:00 - 12:00
 * Review changes to Asset zones and recent Asset management content
 * Lineage Group: Update of ING lineage use case & end-to-end workflow
-  * Data Engine Proxy update and Data Engine OMAS 
+  * Data Engine Proxy and Data Engine OMAS 
   * Asset Lineage & Open Lineage Services 
     * Design patterns of connectors for Open Lineage Services
   * Egeria Graph Repository 
