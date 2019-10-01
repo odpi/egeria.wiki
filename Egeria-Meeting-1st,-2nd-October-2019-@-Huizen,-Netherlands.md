@@ -38,6 +38,7 @@
   * ING
 * Review of governance and security flows
   * Closer look at the “magic algorithm” sitting at the connector for security officer
+* DevOps OMAS Update
 * Multi-tenant & UI architecture discussion
   * Discuss customised static resource per tenant
   * Discuss user stores and how this would work per tenant  
@@ -54,7 +55,6 @@
 * Review the schema attribute/type changes 
 * Education how the platform services work 
 #### Afternoon Session 13:00 - 17:00
-* DevOps OMAS Update
 * Conformance Tests Suite: what and how
 * Process of dependency management and security checks
   * our policy for updating dependencies
