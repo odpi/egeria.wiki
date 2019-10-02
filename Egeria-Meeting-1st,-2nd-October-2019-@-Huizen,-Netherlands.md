@@ -39,6 +39,13 @@
 * Review of governance and security flows
   * Closer look at the “magic algorithm” sitting at the connector for security officer
 * DevOps OMAS Update
+
+## 2nd October 2019
+### Day 2:  Components Update, Operation & Security 9:00 - 17:00
+#### Morning Session 9:00 - 12:00
+* Review new process for updating open metadata types
+* Review the schema attribute/type changes 
+* Education how the platform services work 
 * Multi-tenant & UI architecture discussion
   * Discuss customised static resource per tenant
   * Discuss user stores and how this would work per tenant  
@@ -47,13 +54,6 @@
   * Authorization approach: token vs session 
   * Authorization for users based on profile
   * Plugin mechanism for views and components
-
-## 2nd October 2019
-### Day 2:  Components Update, Operation & Security 9:00 - 17:00
-#### Morning Session 9:00 - 12:00
-* Review new process for updating open metadata types
-* Review the schema attribute/type changes 
-* Education how the platform services work 
 #### Afternoon Session 13:00 - 17:00
 * Conformance Tests Suite: what and how
 * Process of dependency management and security checks
