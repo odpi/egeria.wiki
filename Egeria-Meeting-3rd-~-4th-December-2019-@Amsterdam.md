@@ -1,5 +1,23 @@
+# Egeria Meeting 3rd - 4th December 2019 
+
+### Attendees
+* Ferd Scheepers
+* Mandy Chessell 
+* David Radley 
+* Nigel Jones 
+* Maryna Strelchuk 
+* Daniela Otelea
+* Mike Nicpan
+* Bogdan-Mihail Sava
+* Liviu-Constantin Popa
+* Guy Ackermans
+* Cong Chen
+* Raluca Popa
+* Moya Brannan 
+* William Bittles
+
 ### Agenda
-## 3rd December 2019, 9:00 - 17:00
+### 3rd December 2019, 9:00 - 17:00
 ### Day 1: Technical Components Discussion 
 #### Morning Session 10:30 - 12:00
 * Lineage Group Review & Demo: heterogeneous lineage end-to-end workflow for ING use case
