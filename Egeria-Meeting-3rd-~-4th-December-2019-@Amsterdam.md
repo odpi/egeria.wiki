@@ -7,7 +7,8 @@
   * Egeria Graph Repository for storing metadata
   * Asset Lineage & Open Lineage Services 
   * Asset Search & Lineage UI 
-
+* Governance Action Framework of Egeria 
+  * What, why & how GAF is helping companies taking governance actions
 
 #### Afternoon Session 13:00 - 17:00
 * Egeria UI Architecture
@@ -30,8 +31,7 @@
 * Egeria 2020 Outlook
   * Inspiration speech from Mandy & Ferd
   * Review of planned Egeria release notes in 2020
+  * Community collaboration model
   * Important conferences in 2020
   * How can we make a better Egeria Community
-
-
 
