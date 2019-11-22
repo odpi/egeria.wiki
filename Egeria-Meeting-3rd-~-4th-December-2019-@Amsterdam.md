@@ -20,14 +20,14 @@
 ## 4th December 2019
 ### Day 2:  Architecture & Egeria 2020 Planning 9:00 - 17:00
 #### Morning Session 9:00 - 11:00
-* Deduplication by stewardship server #1650 and catalogue management
+* Deduplication by stewardship server #1650 with catalogue management around it
   * Deduplication workflow & criteria
-  * Catalogue management capabilities around deduplication
+  * How catalogue management capabilities can facilitate it
   * New classification to show it is superceeded via a deduplicated entity.
 * Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy.
 * Zone support use case for OMASes
 
-#### Afternoon Session 13:00 - 17:00
+#### Afternoon Session 13:00 - 16:30
 * Egeria Test Strategy
 * Egeria 2020 Outlook
   * Inspiration speech from Mandy & Ferd
