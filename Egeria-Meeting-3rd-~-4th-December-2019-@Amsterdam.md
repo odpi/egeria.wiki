@@ -33,6 +33,7 @@
 * Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy.
 * Metadata management with Egeria for data quality engines 
 * Minimum core properties for Open Metadata types
+* Zone support use case for OMASes
 
 ### 4th December 2019
 ### Day 2:  Architecture & Egeria 2020 Planning 9:00 - 17:00
@@ -41,7 +42,6 @@
   * Deduplication workflow & criteria
   * How catalogue management capabilities can facilitate it
   * New classification to show it is superceeded via a deduplicated entity.
-* Zone support use case for OMASes
 * Egeria UI Architecture
   * How can we design an UI architecture that is generic and adaptable for every company
 
