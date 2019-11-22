@@ -2,7 +2,7 @@
 ## 3rd December 2019, 9:00 - 17:00
 ### Day 1: Technical Components Discussion 
 #### Morning Session 10:30 - 12:00
-* Lineage Group Review: heterogeneous lineage end-to-end workflow for ING use case
+* Lineage Group Review & Demo: heterogeneous lineage end-to-end workflow for ING use case
   * Integration flow between Data Engine(Data Stage), Data Engine Proxy and Data Engine OMAS
   * Egeria Graph Repository for storing metadata
   * Asset Lineage & Open Lineage Services 
