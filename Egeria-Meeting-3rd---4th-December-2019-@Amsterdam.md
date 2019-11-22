@@ -7,12 +7,13 @@
   * Egeria Graph Repository for storing metadata
   * Asset Lineage & Open Lineage Services 
   * Asset Search & Lineage UI 
-* 
+
+
 #### Afternoon Session 13:00 - 17:00
 * Egeria UI Architecture
   * How can we design an UI architecture that is generic & scalable for every company to adopt
-
-
+* Minimum core properties for Open Metadata types
+* Metadata management with Egeria for data quality engines 
 
 ## 2nd October 2019
 ### Day 2:  Components Update, Operation & Security 9:00 - 17:00
@@ -22,14 +23,15 @@
   * Catalogue management capabilities around deduplication
   * New classification to show it is superceeded via a deduplicated entity.
 * Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy.
+* Zone support use case for OMASes
 
 #### Afternoon Session 13:00 - 17:00
 * Egeria Test Strategy
 * Egeria 2020 Outlook
-  * Inspiring speech from Mandy & Ferd
-  * Review of Planned Egeria Release Notes in 2020
+  * Inspiration speech from Mandy & Ferd
+  * Review of planned Egeria release notes in 2020
   * Important conferences in 2020
-  * How can we improve the Egeria engagement experience 
+  * How can we make a better Egeria Community
 
 
 
