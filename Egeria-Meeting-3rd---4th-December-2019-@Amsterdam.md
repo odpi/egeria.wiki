@@ -7,25 +7,29 @@
   * Egeria Graph Repository for storing metadata
   * Asset Lineage & Open Lineage Services 
   * Asset Search & Lineage UI 
-
+* 
 #### Afternoon Session 13:00 - 17:00
 * Egeria UI Architecture
-  * 
+  * How can we design an UI architecture that is generic & scalable for every company to adopt
+
 
 
 ## 2nd October 2019
 ### Day 2:  Components Update, Operation & Security 9:00 - 17:00
-#### Morning Session 9:00 - 12:00
-* Deduplication of entities by stewardship server #1650
-  * Deduplication workflow and impacts 
-  * Deduplication criteria
+#### Morning Session 9:00 - 11:00
+* Deduplication by stewardship server #1650 and catalogue management
+  * Deduplication workflow & criteria
+  * Catalogue management capabilities around deduplication
   * New classification to show it is superceeded via a deduplicated entity.
 * Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy.
-* Egeria 2020 Outlook
-  * Inspiring speech from Mandy & Ferd
-  * Review of Planned Egeria Release Notes in 2020
-  * Important Egeria topics for conference in 2020 
 
 #### Afternoon Session 13:00 - 17:00
 * Egeria Test Strategy
+* Egeria 2020 Outlook
+  * Inspiring speech from Mandy & Ferd
+  * Review of Planned Egeria Release Notes in 2020
+  * Important conferences in 2020
+  * How can we improve the Egeria engagement experience 
+
+
 
