@@ -1,6 +1,6 @@
 # Egeria Meeting 3rd - 4th December 2019 
 
-### Attendees
+## Attendees
 * Ferd Scheepers
 * Mandy Chessell 
 * David Radley 
@@ -16,7 +16,7 @@
 * Moya Brannan 
 * William Bittles
 
-### Agenda
+## Agenda
 ### 3rd December 2019, 9:00 - 17:00
 ### Day 1: Technical Components Discussion 
 #### Morning Session 10:30 - 12:00
@@ -34,7 +34,7 @@
 * Metadata management with Egeria for data quality engines 
 * Minimum core properties for Open Metadata types
 
-## 4th December 2019
+### 4th December 2019
 ### Day 2:  Architecture & Egeria 2020 Planning 9:00 - 17:00
 #### Morning Session 9:00 - 11:00
 * Deduplication by stewardship server #1650 with catalogue management around it
