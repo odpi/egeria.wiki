@@ -15,6 +15,7 @@
 * Raluca Popa
 * Moya Brannan 
 * William Bittles
+* To be complete
 
 ## Agenda
 ### 3rd December 2019, 9:00 - 17:00
