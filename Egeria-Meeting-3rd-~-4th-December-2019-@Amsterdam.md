@@ -7,12 +7,13 @@
   * Egeria Graph Repository for storing metadata
   * Asset Lineage & Open Lineage Services 
   * Asset Search & Lineage UI 
-* Governance Action Framework of Egeria 
+* Governance Action Framework(GAF) of Egeria 
   * What, why & how GAF is helping companies taking governance actions
+  * Architecture workflow and involved components
 
 #### Afternoon Session 13:00 - 17:00
 * Egeria UI Architecture
-  * How can we design an UI architecture that is generic & scalable for every company to adopt
+  * How can we design an UI architecture that is generic for every company to adopt
 * Minimum core properties for Open Metadata types
 * Metadata management with Egeria for data quality engines 
 
