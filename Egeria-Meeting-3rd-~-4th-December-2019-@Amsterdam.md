@@ -36,8 +36,8 @@
 * Minimum core properties for Open Metadata types
 * Zone support use case for OMASes
 
-### 4th December 2019
-### Day 2:  Architecture & Egeria 2020 Planning 9:00 - 17:00
+### 4th December 2019 9:00 - 17:00
+### Day 2:  Architecture & Egeria 2020 Planning 
 #### Morning Session 9:00 - 11:00
 * Deduplication by stewardship server #1650 with catalogue management around it
   * Deduplication workflow & criteria
