@@ -34,19 +34,21 @@
 * Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy. 
 * Minimum core properties for Open Metadata types
 * Zone support use case for OMASes
+* Egeria Test Strategy
 
 ### 4th December 2019, 9:00 - 17:00
 ### Day 2:  Architecture & Egeria 2020 Planning 
 #### Morning Session 9:00 - 11:00
+* Review the design of exchanging metadata capabilities from OMRS
 * Deduplication by stewardship server #1650 with catalogue management around it
   * Deduplication workflow & criteria
   * How catalogue management capabilities can facilitate it
   * New classification to show it is superceeded via a deduplicated entity.
-* Egeria UI Architecture
-  * How can we design an UI architecture that is generic and adaptable for every company
+
 
 #### Afternoon Session 13:00 - 16:30
-* Egeria Test Strategy
+* Egeria UI Architecture
+  * How can we design an UI architecture that is generic and adaptable for every company
 * Egeria 2020 Outlook
   * Inspiration speech from Mandy & Ferd
   * Review of planned Egeria release notes in 2020
