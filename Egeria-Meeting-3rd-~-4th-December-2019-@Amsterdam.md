@@ -31,12 +31,11 @@
   * Architecture workflow and involved components
 
 #### Afternoon Session 13:00 - 17:00
-* Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy.
-* Metadata management with Egeria for data quality engines 
+* Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy. 
 * Minimum core properties for Open Metadata types
 * Zone support use case for OMASes
 
-### 4th December 2019 9:00 - 17:00
+### 4th December 2019, 9:00 - 17:00
 ### Day 2:  Architecture & Egeria 2020 Planning 
 #### Morning Session 9:00 - 11:00
 * Deduplication by stewardship server #1650 with catalogue management around it
