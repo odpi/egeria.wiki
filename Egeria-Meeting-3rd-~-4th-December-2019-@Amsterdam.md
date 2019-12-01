@@ -21,6 +21,11 @@
 ### 3rd December 2019, 9:00 - 17:00
 ### Day 1: Technical Components Discussion 
 #### Morning Session 10:30 - 12:00
+* Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy. 
+* Zone support use case for OMASes
+* Egeria Test Strategy
+
+#### Afternoon Session 13:00 - 17:00
 * Lineage Group Review & Demo: heterogeneous lineage end-to-end workflow for ING use case
   * Integration flow between Data Engine(Data Stage), Data Engine Proxy and Data Engine OMAS
   * Egeria Graph Repository for storing metadata
@@ -29,12 +34,7 @@
 * Governance Action Framework(GAF) of Egeria 
   * What, why & how GAF is helping companies taking governance actions
   * Architecture workflow and involved components
-
-#### Afternoon Session 13:00 - 17:00
-* Minimum set of metadata that needs to travel with data while we move/copy data from one environment to another in order to retrieve existing rich metadata of the source data and apply to the copy. 
 * Minimum core properties for Open Metadata types
-* Zone support use case for OMASes
-* Egeria Test Strategy
 
 ### 4th December 2019, 9:00 - 17:00
 ### Day 2:  Architecture & Egeria 2020 Planning 
