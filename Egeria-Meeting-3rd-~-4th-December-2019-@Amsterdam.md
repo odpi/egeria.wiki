@@ -15,6 +15,7 @@
 * Raluca Popa
 * Moya Brannan 
 * William Bittles
+* Christopher Grote
 * To be complete
 
 ## Agenda
