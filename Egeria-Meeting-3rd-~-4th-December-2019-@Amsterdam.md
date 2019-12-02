@@ -21,7 +21,7 @@
 
 ## Agenda
 ### 3rd December 2019, 9:00 - 17:00
-### Day 1: Technical Components Discussion 
+### Day 1: Technical Components Topics 
 #### Morning Session 9:00 - 12:00
 * Zone support use case for OMASes
 * Egeria Test Strategy
