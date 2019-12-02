@@ -16,6 +16,7 @@
 * Moya Brannan 
 * William Bittles
 * Christopher Grote
+* Graham Wallis
 * To be complete
 
 ## Agenda
