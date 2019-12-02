@@ -17,7 +17,7 @@
 * William Bittles
 * Christopher Grote
 * Graham Wallis
-* To be complete
+* Nguyen Tran
 
 ## Agenda
 ### 3rd December 2019, 9:00 - 17:00
