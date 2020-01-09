@@ -1,7 +1,8 @@
 ### Next Meetings
-* [Egeria Meeting 3rd - 4th December 2019 9:00 to 17:00 The Netherlands local time](https://github.com/odpi/egeria/wiki/Egeria-Meeting-3rd-~-4th-December-2019-@Amsterdam)
+* [Egeria Meeting 25th - 26th March 2020 9:00 to 17:00 @Hursley GB](https://github.com/odpi/egeria/wiki/Egeria-team-meeting---25th-26th-March-2020-@Hursley-GB)
 
 ### Previous meeting minutes:
+* [Egeria Meeting 3rd - 4th December 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-3rd-~-4th-December-2019-@Amsterdam)
 * [Egeria Meeting 1st - 2nd October 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-1st,-2nd-October-2019-@-Huizen,-Netherlands)
 * [Egeria Meeting 28th-30th August 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-28th-30th-August-2019)
 * [Egeria Meeting 15th-16th July 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-15th-16th-July-2019)
