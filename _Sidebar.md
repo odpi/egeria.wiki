@@ -1,7 +1,7 @@
-### Next Meetings
-Due to the Covid-19 pandemic, face-to-face meetings of the Egeria community have been suspended until
-it is safe for people to meet up face to face.  The [weekly community online meetings](https://github.com/odpi/data-governance/wiki) are still going ahead and the team is also running
-[monthly webinars](https://github.com/odpi/data-governance/tree/master/webinars).
+### Historical face 2 face meeting notes
+
+The following notes from previous face 2 face meetings of the Egeria community are archived here. These were subsequently
+suspended due to the Covid pandemic but will resume shortly.
 
 ### Previous meeting minutes:
 * [Egeria Meeting 3rd - 4th December 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-3rd-~-4th-December-2019-@Amsterdam)
