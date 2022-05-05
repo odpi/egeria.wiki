@@ -1,4 +1,4 @@
-# Welcome to the egeria wiki!
+# Welcome to Egeria
 
 Egeria provides open source code to allow technology from different vendors and open source projects to exchange and manage metadata.  Metadata describes data, from its location, structure, encoding standard through to its business meaning, governance requirements and usage.  It enables an organization to make the best use of its data, whilst protecting people's privacy and its intellectual property.
 
