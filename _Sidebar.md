@@ -3,6 +3,8 @@
 The following notes from previous face 2 face meetings of the Egeria community are archived here. These were subsequently
 suspended due to the Covid pandemic but will resume shortly.
 
+Our regular online meetings and releases have continued - see links to the left for more information.
+
 ### Previous meeting minutes:
 * [Egeria Meeting 3rd - 4th December 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-3rd-~-4th-December-2019-@Amsterdam)
 * [Egeria Meeting 1st - 2nd October 2019](https://github.com/odpi/egeria/wiki/Egeria-Meeting-1st,-2nd-October-2019-@-Huizen,-Netherlands)
